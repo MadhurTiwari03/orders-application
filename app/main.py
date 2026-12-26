@@ -1,6 +1,6 @@
 import socket
 from flask import Blueprint, request, jsonify, render_template, redirect, url_for
-from .. import db
+from . import db
 from .models import Order
 
 bp = Blueprint("main", __name__)
